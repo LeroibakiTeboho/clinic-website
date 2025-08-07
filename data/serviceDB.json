@@ -1,0 +1,20 @@
+[
+  {
+    "title": "General Health",
+    "description": "Comprehensive health assessments and personalized care plans tailored to your unique needs.",
+    "icon": "🩺",
+    "image": "https://images.unsplash.com/photo-1581595219310-6ff38e0c8b4a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  },
+  {
+    "title": "Cosmetic Dermatology",
+    "description": "Advanced treatments for skin rejuvenation, wrinkle reduction, and aesthetic enhancement.",
+    "icon": "💆‍♀️",
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  },
+  {
+    "title": "Wellness Coaching",
+    "description": "Holistic approach to wellbeing with nutrition, lifestyle, and stress management guidance.",
+    "icon": "🧘",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2120&q=80"
+  }
+]

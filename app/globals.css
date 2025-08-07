@@ -1,26 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary-light: #e0f2fe;
+  --primary-dark: #0369a1;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.glass {
+  @apply bg-clip-padding backdrop-filter backdrop-blur-lg bg-white/20 dark:bg-gray-800/20;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.service-card {
+  perspective: 1000px;
+}
+.service-card-inner {
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+.service-card:hover .service-card-inner {
+  transform: rotateY(180deg);
+}
+.service-card-front, .service-card-back {
+  backface-visibility: hidden;
+}
+.service-card-back {
+  transform: rotateY(180deg);
 }

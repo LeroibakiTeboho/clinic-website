@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Sarah Johnson",
+    "role": "Executive Director",
+    "content":
+      "Dr. West's approach transformed my health. Her personalized care and attention to detail are unmatched in today's healthcare landscape.",
+    "avatar": "👩"
+  },
+  {
+    "name": "Michael Chen",
+    "role": "Tech Entrepreneur",
+    "content":
+      "The wellness coaching program helped me manage stress during our funding round. I've never felt better both physically and mentally.",
+    "avatar": "👨"
+  },
+  {
+    "name": "Elena Rodriguez",
+    "role": "Fashion Designer",
+    "content":
+      "The cosmetic dermatology results exceeded my expectations. Natural-looking rejuvenation with zero downtime.",
+    "avatar": "👩‍🎨"
+  },
+  {
+    "name": "Robert Thompson",
+    "role": "Finance Executive",
+    "content":
+      "Comprehensive health screening caught potential issues early. Dr. West's expertise gave me peace of mind.",
+    "avatar": "👨‍💼"
+  }
+]
